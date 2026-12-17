@@ -1,0 +1,7 @@
+{
+  "method": "GET",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "status_code": 200,
+  "elapsed_ms": 29.67,
+  "body_preview": "[{\"bookingid\":2485}]"
+}

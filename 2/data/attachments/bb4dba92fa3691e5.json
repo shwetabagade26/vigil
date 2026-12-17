@@ -1,0 +1,7 @@
+{
+  "method": "GET",
+  "url": "https://restful-booker.herokuapp.com/ping",
+  "status_code": 201,
+  "elapsed_ms": 128.31,
+  "body_preview": "Created"
+}

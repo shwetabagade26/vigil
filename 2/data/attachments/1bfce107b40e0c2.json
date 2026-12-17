@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "status_code": 200,
+  "elapsed_ms": 30.07,
+  "body_preview": "{\"bookingid\":2484,\"booking\":{\"firstname\":\"Siddharthlmfn\",\"lastname\":\"Patil\",\"totalprice\":5543,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-08\",\"checkout\":\"2027-01-12\"},\"additionalneeds\":\"Late Night Check-in\"}}"
+}
