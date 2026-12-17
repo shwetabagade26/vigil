@@ -53,6 +53,10 @@ jobs:
           ref: gh-pages
           path: gh-pages
 
+      - name: Remove .git metadata from history checkout
+        if: always()
+        run: rm -rf gh-pages/.git
+
       - name: Build Allure HTML report with history
         uses: simple-elf/allure-report-action@v1.15
         if: always()
@@ -62,6 +66,12 @@ jobs:
           gh_pages: gh-pages
           allure_history: allure-history
           keep_reports: 15
+
+      - name: Verify Allure report files before publish
+        if: always()
+        run: |
+          rm -rf allure-history/.git
+          ls -la allure-history
 
       - name: Publish Allure report to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
