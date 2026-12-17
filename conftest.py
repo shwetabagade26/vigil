@@ -60,7 +60,13 @@ def active_reservation(
 def browser() -> Browser:
     with sync_playwright() as p:
         p.selectors.set_test_id_attribute("data-test")
-        launched = p.chromium.launch(headless=settings.headless)
+        launch_options = {
+            "headless": settings.headless
+        }
+        if settings.browser_channel:
+            launch_options["channel"] = settings.browser_channel
+
+        launched = p.chromium.launch(**launch_options)
         yield launched
         launched.close()
 

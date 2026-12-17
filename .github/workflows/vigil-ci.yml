@@ -1,0 +1,72 @@
+name: Vigil CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test-and-report:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install Playwright Chromium and OS dependencies
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run Vigil API & UI suites in parallel
+        env:
+          VIGIL_API_BASE_URL: https://restful-booker.herokuapp.com
+          VIGIL_API_USER: admin
+          VIGIL_API_PASS: password123
+          VIGIL_HTTP_TIMEOUT: "15"
+          VIGIL_UI_BASE_URL: https://www.saucedemo.com
+          VIGIL_UI_USER: standard_user
+          VIGIL_UI_PASS: secret_sauce
+          VIGIL_HEADLESS: "true"
+          VIGIL_SLOW_MO: "0"
+        run: python -m pytest -n auto --clean-alluredir
+
+      - name: Load previous Allure report history
+        uses: actions/checkout@v7
+        if: always()
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      - name: Build Allure HTML report with history
+        uses: simple-elf/allure-report-action@v1.15
+        if: always()
+        with:
+          allure_results: allure-results
+          allure_report: allure-report
+          gh_pages: gh-pages
+          allure_history: allure-history
+          keep_reports: 15
+
+      - name: Publish Allure report to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        if: always() && github.ref == 'refs/heads/main'
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./allure-history

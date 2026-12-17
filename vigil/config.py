@@ -20,6 +20,7 @@ class VigilConfig:
     ui_user: str = os.getenv("VIGIL_UI_USER", "standard_user")
     ui_pass: str = os.getenv("VIGIL_UI_PASS", "secret_sauce")
     headless: bool = os.getenv("VIGIL_HEADLESS", "true").lower() == "true"
+    browser_channel: str = os.getenv("VIGIL_BROWSER_CHANNEL", "").strip()
 
 
 settings = VigilConfig()
