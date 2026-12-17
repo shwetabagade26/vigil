@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "status_code": 200,
+  "elapsed_ms": 7.83,
+  "body_preview": "{\"bookingid\":2084,\"booking\":{\"firstname\":\"Ananyaznze\",\"lastname\":\"Kulkarni\",\"totalprice\":6140,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2026-12-28\",\"checkout\":\"2027-01-01\"},\"additionalneeds\":\"Early Check-in\"}}"
+}

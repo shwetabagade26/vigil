@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "status_code": 200,
+  "elapsed_ms": 7.73,
+  "body_preview": "{\"bookingid\":2088,\"booking\":{\"firstname\":\"Siddharthvnjt\",\"lastname\":\"Patil\",\"totalprice\":6402,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2026-12-26\",\"checkout\":\"2026-12-30\"},\"additionalneeds\":\"High Floor Quiet Room\"}}"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "PATCH",
+  "url": "https://restful-booker.herokuapp.com/booking/2085",
+  "status_code": 200,
+  "elapsed_ms": 8.08,
+  "body_preview": "{\"firstname\":\"Meeranyvm\",\"lastname\":\"Joshi\",\"totalprice\":7972,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-01\",\"checkout\":\"2027-01-05\"},\"additionalneeds\":\"Vegetarian Breakfast\"}"
+}

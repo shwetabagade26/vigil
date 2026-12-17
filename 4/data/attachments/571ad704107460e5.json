@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/2084",
+  "status_code": 200,
+  "elapsed_ms": 7.98,
+  "body_preview": "{\"firstname\":\"Ananyaznze\",\"lastname\":\"Kulkarni\",\"totalprice\":7800,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2026-12-28\",\"checkout\":\"2027-01-01\"},\"additionalneeds\":\"Cab to Pune Station\"}"
+}

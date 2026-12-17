@@ -1,0 +1,7 @@
+{
+  "method": "DELETE",
+  "url": "https://restful-booker.herokuapp.com/booking/2086",
+  "status_code": 201,
+  "elapsed_ms": 8.32,
+  "body_preview": "Created"
+}
