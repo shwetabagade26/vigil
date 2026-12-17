@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/auth",
+  "status_code": 200,
+  "elapsed_ms": 81.84,
+  "body_preview": "{\"token\":\"83fafb4dca09987\"}"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "status_code": 200,
+  "elapsed_ms": 82.86,
+  "body_preview": "{\"bookingid\":2894,\"booking\":{\"firstname\":\"Meeraxhfj\",\"lastname\":\"Joshi\",\"totalprice\":4391,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-11\",\"checkout\":\"2027-01-15\"},\"additionalneeds\":\"Breakfast Included\"}}"
+}

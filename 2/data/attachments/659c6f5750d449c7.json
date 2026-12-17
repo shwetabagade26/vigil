@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "status_code": 200,
+  "elapsed_ms": 74.26,
+  "body_preview": "{\"bookingid\":2885,\"booking\":{\"firstname\":\"Rohanfely\",\"lastname\":\"Deshmukh\",\"totalprice\":3445,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2026-12-26\",\"checkout\":\"2026-12-30\"},\"additionalneeds\":\"Airport Pickup\"}}"
+}
